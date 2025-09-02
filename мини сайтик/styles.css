@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap');
+:root{
+    --color-header: rgb(227, 199, 253);
+    --color-full :rgb(0, 0, 0);
+}
+html,body{
+    height: 100%;
+    margin: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Josefin Slab", serif;
+    background-color: var(--color-full);
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex: 1;
+}
+a{
+    color: #222;
+    text-decoration: none;
+}
+a:hover{
+    color: rgb(243, 0, 0);
+}
+header{
+ background-color: var(--color-header);
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 12px 20px;
+}
+.logo{
+font-size: 32px;
+font-weight: 700;
+position: static;
+}
+.shapka ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+.shapka a{
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+}
+img{
+    width: 640px;
+    height: 500px;
+    object-fit: scale-down;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 20px;
+}
+.hero-text{
+    flex: 1;
+    max-width: 500px;
+    color: rgb(255, 255, 255);
+}
+.hero-text h1{
+    font-size: 50px;
+}
+.hero-text p {
+    font-size: 50px;
+}
+.hero-photo img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+.btn{
+    text-decoration: none;
+    font-size: 20px;
+    color: blueviolet;
+    border: 2px solid rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 20px;
+}
+
+footer{
+    background-color: var(--color-header);
+    border-top: 1px solid #eee;
+    padding: 24px;
+}
+.footer_inner{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+.footer_nav, .footer_contacts{
+    display: flex;
+    gap: 26px;
+}
+.footer_contacts, .footer_nav{
+    display: flex;
+    color: #222;
+}
+.footer_contacts a, .footer_nav a{
+    text-decoration: none;
+}
+.footer_contacts a:hover .footer_nav a:hover{
+    text-decoration: underline;
+}
+address{
+    font-style: normal;
+}
